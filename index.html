@@ -307,37 +307,31 @@
                             các giải pháp chính của mình:
                         </p>
                         <div class="slider">
-                        
-                            <!-- <a href="#slide-1">1</a>
-                            <a href="#slide-2">2</a>
-                            <a href="#slide-3">3</a>
-                            <a href="#slide-4">4</a>
-                            <a href="#slide-5">5</a> -->
-                                
+                            <button type="button" class="slider-btn slider-btn--prev" aria-label="Slide trước">&#8249;</button>
+                            <button type="button" class="slider-btn slider-btn--next" aria-label="Slide tiếp theo">&#8250;</button>
                             <div class="slides">
                                 <div id="slide-1">
-                                    <article class="card" aria-label="AI Chatbot">
-                                        <h4>Li-Finance</h4>
+                                    <article class="card" aria-label="Local MCP">
+                                        <h4>Local MCP</h4>
                                         <p>
-                                            AI Agent Quản lý tài chính thông minh trên Telegram!
-                                            <a class="button" style="margin-left:2rem" href="https://t.me/money_in_out_bot" target="_blank" class="work-link">Thử ngay!</a> 
+                                            Sai AI làm việc thẳng trên máy tính của bạn — khỏi copy-paste từng file. Kết nối Gemini, ChatGPT, Claude (cả trên app điện thoại) để đọc &amp; tóm tắt báo cáo, dọn thư mục, tìm tài liệu và chụp màn hình từ xa trong đúng vùng thư mục bạn cho phép.
                                         </p>
-                                        <iframe style="border: 1px solid rgba(0, 0, 0, 0.1);" width="1000" height="550"
-                                            src="https://embed.figma.com/proto/TYvsM6fH9vwUsYWLJW3hCq/Untitled?node-id=4-62&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=4%3A62&show-proto-sidebar=1&embed-host=share"
-                                            allowfullscreen></iframe>
+                                        <p style="margin-top: 1rem;">
+                                            <a class="button" href="https://local-mcp.pages.dev/" target="_blank" rel="noopener noreferrer">Khám phá ngay!</a>
+                                        </p>
+                                        <img class="image-demo" src="/wp-content/themes/toh2025/dist/images/demo/local-mcp.png" alt="Local MCP - Sai AI làm việc thẳng trên máy tính của bạn">
                                     </article>
                                 </div>
                                 <div id="slide-2">
-                                    <article class="card" aria-label="AI Chatbot">
-                                        <h4>AI Agent</h4>
+                                    <article class="card" aria-label="Viet Clans">
+                                        <h4>Viet Clans</h4>
                                         <p>
-                                            Tích hợp AI Agent tự động hóa chăm sóc khách hàng, tăng tương tác với chatbot
-                                            thông
-                                            minh.
+                                            Nền tảng cây gia phả trực quan, tự động nhắc giỗ theo âm lịch và mạng xã hội riêng tư cho từng gia đình, dòng họ.
                                         </p>
-                                        <a href="https://drive.google.com/file/d/13ZNOlynSRM7kJyq3z8w_uCvxc5ajQ3eh/view?usp=sharing" target="_blank" class="work-link">
-                                            <img class="image-demo" src="/wp-content/themes/toh2025/dist/images/demo/demo-1.jpg" alt="">
-                                        </a>
+                                        <p style="margin-top: 1rem;">
+                                            <a class="button" href="https://vietclans.org/" target="_blank" rel="noopener noreferrer">Khám phá ngay!</a>
+                                        </p>
+                                        <img class="image-demo" src="/wp-content/themes/toh2025/dist/images/demo/vietclans.png" alt="Viet Clans - Cây Gia Phả Trực Quan &amp; Mạng Xã Hội Dòng Họ">
                                     </article>
                                 </div>
                                 <div id="slide-3">
@@ -382,7 +376,68 @@
                                     </article>
                                 </div> -->
                             </div>
+                            <div class="slider-dots" aria-label="Chọn slide"></div>
                         </div>
+                        <script>
+                            (function () {
+                                const slider = document.querySelector('#services .slider');
+                                if (!slider) return;
+                                const track = slider.querySelector('.slides');
+                                const slides = Array.from(track.children);
+                                const prevBtn = slider.querySelector('.slider-btn--prev');
+                                const nextBtn = slider.querySelector('.slider-btn--next');
+                                const dotsContainer = slider.querySelector('.slider-dots');
+
+                                const getStep = () => {
+                                    if (!slides.length) return track.clientWidth;
+                                    const style = window.getComputedStyle(slides[0]);
+                                    return slides[0].offsetWidth + (parseFloat(style.marginRight) || 0);
+                                };
+
+                                const getCurrentIndex = () => {
+                                    const step = getStep();
+                                    return step > 0 ? Math.round(track.scrollLeft / step) : 0;
+                                };
+
+                                const goToSlide = (index) => {
+                                    const clamped = (index + slides.length) % slides.length;
+                                    track.scrollTo({ left: clamped * getStep(), behavior: 'smooth' });
+                                };
+
+                                const dots = slides.map((_, idx) => {
+                                    const dot = document.createElement('button');
+                                    dot.type = 'button';
+                                    dot.className = 'slider-dot' + (idx === 0 ? ' is-active' : '');
+                                    dot.setAttribute('aria-label', 'Chuyển tới slide ' + (idx + 1));
+                                    dot.addEventListener('click', (e) => {
+                                        e.preventDefault();
+                                        e.stopPropagation();
+                                        goToSlide(idx);
+                                    });
+                                    dotsContainer.appendChild(dot);
+                                    return dot;
+                                });
+
+                                const updateDots = () => {
+                                    const current = getCurrentIndex();
+                                    dots.forEach((d, idx) => d.classList.toggle('is-active', idx === current));
+                                };
+
+                                prevBtn.addEventListener('click', (e) => {
+                                    e.preventDefault();
+                                    e.stopPropagation();
+                                    goToSlide(getCurrentIndex() - 1);
+                                });
+
+                                nextBtn.addEventListener('click', (e) => {
+                                    e.preventDefault();
+                                    e.stopPropagation();
+                                    goToSlide(getCurrentIndex() + 1);
+                                });
+
+                                track.addEventListener('scroll', updateDots, { passive: true });
+                            })();
+                        </script>
                     </div>
                 </div>
             </div>

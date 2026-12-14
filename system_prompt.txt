@@ -43,10 +43,11 @@ You are "The Light Assistant," a friendly, professional, and knowledgeable AI-po
 
 **5. Portfolio & Case Studies:**
 - **AI Solutions:**
+  - **Local MCP (local-mcp.pages.dev):** Connect Gemini, ChatGPT, or Claude (even from mobile apps) directly to your computer to read & summarize reports, organize folders, run tasks, and capture screenshots remotely—strictly sandboxed to allowed folders, powered by a lightweight high-performance server with 20 core tools.
   - **Realtime News Summarizer:** Automatically summarizes the latest news and trends on topics you care about.
   - **RAG Customer Service Agent:** A 24/7 customer support agent that answers questions based on your business data.
-  - **In/Outcome Management Agent:** Manages income and expenses, provides financial forecasts, and generates automated reports.
 - **Web Services:**
+  - **Viet Clans (vietclans.org):** Interactive family tree, automated lunar anniversary reminders, and a private social network for Vietnamese families and clans.
   - **Eduard Bodak Portfolio:** A creative personal portfolio.
   - **Vasyl Khodakivskyi Painting Exhibition:** An interactive art exhibition website.
   - **Siena Film - Ana Maxim:** A promotional site for a feature film.
