@@ -9,8 +9,8 @@
       tag: '01 · LOCAL-FIRST AI',
       title: 'Local MCP',
       desc: 'Nối thẳng Gemini, ChatGPT, Claude vào đúng thư mục bạn cho phép để đọc file, dọn máy và chụp màn hình từ xa — 100% Local-first, tiết kiệm token.',
-      status: '● ĐANG CHẠY · local-mcp.pages.dev',
-      href: 'https://local-mcp.pages.dev/',
+      status: '● ĐANG CHẠY · local-mcp.vietclans.org',
+      href: 'https://local-mcp.vietclans.org/',
       cta: 'Khám phá Local MCP',
       logs: [
         'mount /Users/you/Projects (read-write)',
@@ -22,8 +22,8 @@
       tag: '02 · CSKH & CHỐT ĐƠN 24/7',
       title: 'Support Agent',
       desc: 'Trả lời khách trên Website & Zalo Bot theo đúng tài liệu của shop — hiểu tiếng Việt gõ tắt, khéo xử lý khi khách chê đắt và gọi chủ shop ngay khi cần.',
-      status: '● ZALO & WEB · PHẢN HỒI < 2,4S',
-      href: 'https://local-mcp.pages.dev/',
+      status: '● ZALO & WEB · chatbot-agent.vietclans.org',
+      href: 'https://chatbot-agent.vietclans.org/',
       cta: 'Xem bot chạy thật',
       logs: [
         'zalo.in: "shop oi giao q7 bn phut?"',
