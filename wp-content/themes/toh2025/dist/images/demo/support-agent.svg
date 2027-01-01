@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" width="1280" height="800" role="img" aria-label="Support Agent — Bot bán hàng nói chuyện có cảm xúc, biết lúc nào cần gọi bạn">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+    </style>
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="12" stdDeviation="18" flood-color="#15291f" flood-opacity="0.09" />
+    </filter>
+  </defs>
+
+  <!-- Light jade background matching latest support-agent-docker/landing/styles.css -->
+  <rect width="1280" height="800" fill="#eaf0ea" />
+
+  <!-- Top Navigation -->
+  <g transform="translate(80, 48)">
+    <rect x="0" y="0" width="38" height="38" rx="9" fill="#cbdacd" />
+    <circle cx="17.5" cy="23" r="6.8" fill="none" stroke="#15291f" stroke-width="3.6" />
+    <path d="M24.3 15.5V30.5" stroke="#15291f" stroke-width="3.6" stroke-linecap="round" />
+    <path d="M16 11l5.5-5" stroke="#a9211a" stroke-width="3.6" stroke-linecap="round" />
+    <text x="52" y="27" class="sans" font-size="22" font-weight="700" fill="#15291f">Support Agent</text>
+
+    <rect x="990" y="0" width="130" height="44" rx="10" fill="#15291f" />
+    <text x="1055" y="28" text-anchor="middle" class="sans" font-size="18" font-weight="600" fill="#ffffff">Dùng thử</text>
+  </g>
+
+  <!-- Left Column: Hero Headline & 4 Plain Selling Points -->
+  <g transform="translate(80, 175)">
+    <text x="0" y="0" class="sans" font-size="48" font-weight="800" fill="#15291f" letter-spacing="-0.8">Bot bán hàng nói chuyện</text>
+    <text x="0" y="58" class="sans" font-size="48" font-weight="800" fill="#15291f" letter-spacing="-0.8">có cảm xúc, biết lúc nào</text>
+    <text x="0" y="116" class="sans" font-size="48" font-weight="800" fill="#183a2b" letter-spacing="-0.8">cần gọi bạn</text>
+
+    <text x="0" y="170" class="sans" font-size="21" fill="#44574c">Trả lời khách trên Website và Zalo Bot bằng tài liệu của shop,</text>
+    <text x="0" y="200" class="sans" font-size="21" fill="#44574c">kể cả khi khách gõ tắt, không dấu. Chạy trên máy chủ của bạn.</text>
+
+    <!-- Primary CTA -->
+    <rect x="0" y="232" width="218" height="54" rx="10" fill="#15291f" />
+    <text x="109" y="266" text-anchor="middle" class="sans" font-size="19" font-weight="600" fill="#ffffff">Đăng ký dùng thử</text>
+
+    <!-- 4 Selling Points Grid -->
+    <g transform="translate(0, 326)">
+      <rect x="0" y="0" width="280" height="62" rx="10" fill="#cbdacd" fill-opacity="0.55" />
+      <circle cx="22" cy="31" r="5" fill="#183a2b" />
+      <text x="38" y="37" class="sans" font-size="17" font-weight="600" fill="#15291f">Không trả lời cứng nhắc</text>
+
+      <rect x="296" y="0" width="298" height="62" rx="10" fill="#cbdacd" fill-opacity="0.55" />
+      <circle cx="318" cy="31" r="5" fill="#183a2b" />
+      <text x="334" y="37" class="sans" font-size="17" font-weight="600" fill="#15291f">Khéo khi khách chê đắt, xin giảm</text>
+
+      <rect x="0" y="76" width="280" height="62" rx="10" fill="#cbdacd" fill-opacity="0.55" />
+      <circle cx="22" cy="107" r="5" fill="#183a2b" />
+      <text x="38" y="113" class="sans" font-size="17" font-weight="600" fill="#15291f">Có model dự phòng</text>
+
+      <rect x="296" y="76" width="298" height="62" rx="10" fill="#cbdacd" fill-opacity="0.55" />
+      <circle cx="318" cy="107" r="5" fill="#183a2b" />
+      <text x="334" y="113" class="sans" font-size="17" font-weight="600" fill="#15291f">Tiết kiệm token từ thiết kế</text>
+    </g>
+  </g>
+
+  <!-- Right Column: Real Chat Illustration from landing/index.html -->
+  <g transform="translate(716, 152)" filter="url(#cardShadow)">
+    <rect x="0" y="0" width="484" height="516" rx="18" fill="#ffffff" stroke="#15291f" stroke-opacity="0.1" stroke-width="1.5" />
+
+    <!-- Chat header -->
+    <rect x="0" y="0" width="484" height="62" rx="18" fill="#183a2b" />
+    <rect x="0" y="42" width="484" height="20" fill="#183a2b" />
+    <circle cx="30" cy="31" r="7" fill="#cbdacd" />
+    <text x="48" y="37" class="sans" font-size="18" font-weight="700" fill="#ffffff">Support Agent · Website &amp; Zalo Bot</text>
+
+    <!-- Customer Bubble 1 -->
+    <rect x="96" y="92" width="360" height="58" rx="14" fill="#eaf0ea" />
+    <text x="116" y="127" class="sans" font-size="18" font-weight="500" fill="#15291f">shop oi e cai mai ko dc, chan qua</text>
+
+    <!-- Bot Bubble 1 -->
+    <rect x="28" y="168" width="412" height="122" rx="14" fill="#15291f" />
+    <text x="48" y="200" class="sans" font-size="17.5" fill="#ffffff">Ôi, loay hoay mãi mà chưa được thì nản</text>
+    <text x="48" y="226" class="sans" font-size="17.5" fill="#ffffff">thật ạ. Mình đừng lo, anh/chị chụp giúp em</text>
+    <text x="48" y="252" class="sans" font-size="17.5" fill="#ffffff">dòng báo lỗi, em xem cùng mình ngay nhé.</text>
+    <text x="48" y="276" class="sans" font-size="13" fill="#cbdacd">Nhận diện cảm xúc · Đổi giọng tự nhiên</text>
+
+    <!-- Fallback / Admin Status Pill -->
+    <rect x="28" y="316" width="428" height="82" rx="12" fill="#cbdacd" fill-opacity="0.4" stroke="#15291f" stroke-opacity="0.1" />
+    <text x="48" y="346" class="sans" font-size="14" font-weight="700" fill="#a9211a">MODEL CHÍNH LỖI → TỰ CHUYỂN DỰ PHÒNG 1</text>
+    <text x="48" y="376" class="sans" font-size="16" fill="#15291f">Không ngắt quãng cuộc chat của khách</text>
+
+    <!-- Live Admin Takeover Pill -->
+    <rect x="28" y="414" width="428" height="72" rx="12" fill="#183a2b" />
+    <text x="48" y="444" class="sans" font-size="15" font-weight="700" fill="#cbdacd">CHỦ SHOP KIỂM SOÁT TRỰC TIẾP</text>
+    <text x="48" y="470" class="sans" font-size="16" fill="#ffffff">Tạm dừng bot &amp; nhảy vào trả lời thay từ /admin</text>
+  </g>
+</svg>
