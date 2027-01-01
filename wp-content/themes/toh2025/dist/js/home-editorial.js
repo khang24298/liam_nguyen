@@ -22,8 +22,8 @@
       tag: '02 · CSKH & CHỐT ĐƠN 24/7',
       title: 'Support Agent',
       desc: 'Trả lời khách trên Website & Zalo Bot theo đúng tài liệu của shop — hiểu tiếng Việt gõ tắt, khéo xử lý khi khách chê đắt và gọi chủ shop ngay khi cần.',
-      status: '● ZALO & WEB · chatbot-agent.vietclans.org',
-      href: 'https://chatbot-agent.vietclans.org/',
+      status: '● ZALO & WEB · chat-agent.vietclans.org',
+      href: 'https://chat-agent.vietclans.org/',
       cta: 'Xem bot chạy thật',
       logs: [
         'zalo.in: "shop oi giao q7 bn phut?"',
